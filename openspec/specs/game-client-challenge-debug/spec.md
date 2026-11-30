@@ -1,4 +1,9 @@
-## ADDED Requirements
+# game-client-challenge-debug Specification
+
+## Purpose
+定义游戏端关卡编辑、导入与调试流程，以及娱乐挑战、Rank 玩法、正式开局和副屏的呈现与交互，规范关卡追加、调试状态显示和多人游戏准备。
+
+## Requirements
 
 ### Requirement: 游戏端 RGB 编辑与调试
 游戏端 SHALL 参照旧版调试格距和编辑网格分隔线绘制 RGB 格子，隐藏层次标记和层次开关，并在复制指定颜色到所有帧成功时复用保存成功的提示样式。
