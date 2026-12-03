@@ -29,4 +29,4 @@
 
 ## Impact
 
-实现范围为 ledGame 游戏端。该 change 记录在 ledGame-platform 的 OpenSpec 中。
+本轮还涉及编辑首屏、布线分控颜色和首点编号、后续布线点数限制、副屏下标题字体、Simple 矩阵分隔线、调试失败默认重试，以及符号灯工具入口和绘制方向。实现范围包括 ledGame 游戏端和随客户端打包的 ledGame-backend。该 change 记录在 ledGame-platform 的 OpenSpec 中。
