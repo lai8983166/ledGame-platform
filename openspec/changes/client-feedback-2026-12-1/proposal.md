@@ -13,11 +13,14 @@
 - 调试外圈边框与格子边框一致，样式参考旧版游戏端。
 - Simple 的“复制当前帧到后一帧”在当前帧之后插入副本，原后续帧顺延。
 
+- 精简媒体库页头、调整投币配置顺序并简化帮助页，常规打包保持版本变更记录为空。
+- 每次进入关卡只播放一次该关背景音乐；修复本地音频试听和 Rank 编辑器视频的时长与跳播。
+
 ## Capabilities
 
 ### New Capabilities
 
-无。
+game-client-operator-settings-help 涉及投币设置和帮助内容。
 
 ### Modified Capabilities
 
@@ -26,6 +29,10 @@
 - game-client-challenge-debug 涉及调试启动、时间限制、Rank 玩家编号、手动跳关和矩阵边框。
 - per-game-floor-wiring 涉及布线格的中心十字、框选反馈和矩阵边框。
 - simple-editor-toolbar-simplification 涉及复制帧插入语义。
+
+- media-library-import 涉及媒体库页头与根目录选择。
+- game-media-presentation-controls 涉及本地试听和 Rank 玩法介绍视频预览。
+- game-debug-playback-control 涉及所有玩法的关卡背景音乐。
 
 ## Impact
 
