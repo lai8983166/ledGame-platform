@@ -46,3 +46,12 @@ portable:dist SHALL 同时生成开发目录和客户 ZIP。游戏端 SHALL 校�
 
 - **WHEN** 内嵌运行资源已准备，开发者在未指定联调后端的终端运行 pnpm dev
 - **THEN** 主窗口加载开发页面，等待内嵌后端就绪后显示激活窗口或已授权的工作区
+
+### Requirement: 触屏直启程序文件名
+
+Windows 开发目录版和客户 ZIP SHALL 均使用 `touch_display_direct_start.exe` 作为触屏直启入口。该入口 SHALL 继续执行常规激活和初始化，完成后进入触屏游戏界面。
+
+#### Scenario: 从新打包的目录启动
+
+- **WHEN** 用户运行 `touch_display_direct_start.exe`
+- **THEN** 游戏端运行常规启动流程并进入触屏游戏界面
