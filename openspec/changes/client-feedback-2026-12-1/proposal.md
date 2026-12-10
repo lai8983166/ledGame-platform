@@ -18,11 +18,14 @@
 
 - 游戏端投币模式接收旧版 Ctrl+R，待机累计达到已配置币数后才创建准备会话。
 
+- 游戏端以简体中文为翻译源，在提交时更新受影响键的 13 种译文。
+
 ## Capabilities
 
 ### New Capabilities
 
-game-client-operator-settings-help 涉及投币设置和帮助内容。
+- game-client-operator-settings-help 涉及投币设置和帮助内容。
+- game-client-translation-workflow 涉及中文界面文案增量翻译。
 
 ### Modified Capabilities
 
