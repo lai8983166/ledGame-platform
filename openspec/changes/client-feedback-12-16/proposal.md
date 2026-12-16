@@ -1,0 +1,22 @@
+## Why
+
+客户机可能在搜索控制器前就因网卡或端口不可用而开局失败。原触屏仅识别未搜索到控制器，其他硬件错误会中断等待并显示内部诊断信息。
+
+## What Changes
+
+- 扩展 12 月 1 日反馈中的等待行为，覆盖所有开局硬件故障。
+- 提供简短的本地化提示和原会话重试，保留调试诊断与非硬件错误恢复流程。
+
+## Capabilities
+
+### New Capabilities
+
+无。
+
+### Modified Capabilities
+
+- `touch-game-preparation-presentation` 统一开局硬件失败后的等待与提示。
+
+## Impact
+
+涉及 ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口和现有翻译。
