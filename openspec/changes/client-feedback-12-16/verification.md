@@ -47,3 +47,9 @@
 - Windows pnpm portable:dist 成功。目录版与 ZIP 的后台 JAR 及游戏数据库逐字节一致。ZIP 发布 ID 为 af4e93f4-7d5a-46ec-bf9f-03dacf485d25。
 - 直接使用 ZIP 的 JAR 和数据库副本，模拟 simple 全局超时与生命耗尽，调试和正式模式分别验证三种策略，共 12 组通过。Rank 386 和 387 的六个玩家颜色均为 #0000FF、#00FF00、#FFFF00、#800080、#9B6BFF、#FF7A45。未连接现场硬件。
 - LED Game-1.03-win.zip SHA-256 为 5c87a1d0982ab91c4856df39e4c32567f349ce9b3748ba9b788cd443b3a802fb。
+
+## 娱乐挑战调试外围灯复验
+
+ledGame 6211a5d 通过 13 项单元测试、20 项调试界面测试和 36 组像素对齐测试。运行后测量四面圆灯和方灯，覆盖 16×36 常规布局、8×8 单面 64 灯密集布局、窗口缩放与独立点击。
+
+Windows pnpm portable:dist 通过。目录版与 ZIP 的 app.asar 均包含与构建输出逐字节相同的 index-zrrUs493.js。发布 ID 为 6cc613f5-a38c-457c-b304-ee6aeb342fb2，ZIP SHA-256 为 ba94b674e79236d6193999af7adfd1f828e9bd5a798d7b277d84e86942c058c7。

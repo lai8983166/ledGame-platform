@@ -22,7 +22,7 @@
 - `touch-game-preparation-presentation` 统一开局硬件失败后的等待与提示。
 
 - `game-catalog-card-management` 分类删除按钮位于封面左下角。
-- `editor-debug-workspace` 调试联动副屏、娱乐矩阵缩放与全局失败处理。
+- `editor-debug-workspace` 调试联动副屏、娱乐矩阵缩放、按格子边长 80% 显示外围灯与全局失败处理。
 - `rank-session-player-colors` 更新前四位玩家默认颜色。
 - `game-pixel-light-layout-editor` 符号灯清空及保存反馈。
 - `per-game-floor-wiring` 面板编号及配置字号。
