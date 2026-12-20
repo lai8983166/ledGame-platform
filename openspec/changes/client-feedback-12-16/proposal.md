@@ -9,6 +9,8 @@
 
 - 调整分类删除位置、调试副屏和矩阵、符号灯清空与反馈、配置字号、布线编号及配置资源原名。
 
+- 调试时全局失败执行选定策略，恢复 Rank 前四位玩家的旧端默认色。
+
 ## Capabilities
 
 ### New Capabilities
@@ -20,11 +22,12 @@
 - `touch-game-preparation-presentation` 统一开局硬件失败后的等待与提示。
 
 - `game-catalog-card-management` 分类删除按钮位于封面左下角。
-- `editor-debug-workspace` 调试联动副屏和娱乐矩阵缩放。
+- `editor-debug-workspace` 调试联动副屏、娱乐矩阵缩放与全局失败处理。
+- `rank-session-player-colors` 更新前四位玩家默认颜色。
 - `game-pixel-light-layout-editor` 符号灯清空及保存反馈。
 - `per-game-floor-wiring` 面板编号及配置字号。
 - `game-client-settings-layout` 配置资源保留原名。
 
 ## Impact
 
-涉及 ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口和现有翻译。
+涉及 ledGame-backend 关卡处理和 Rank 配色、ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口和现有翻译。
