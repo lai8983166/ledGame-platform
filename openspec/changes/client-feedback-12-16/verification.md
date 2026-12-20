@@ -63,6 +63,6 @@ Windows pnpm portable:dist 通过。目录版与客户 ZIP 的 app.asar 均包�
 ## 会员管理端 IP 修复复验
 
 - ledGame c914513、ledGame-backend 21de58d。28 项配置相关单元测试、7 项后台测试、10 项反馈配置界面测试和 3 项 settings-only 界面测试通过。覆盖非法输入、后台拒绝、文件替换失败、原值重存、旧配置修复。
-- Windows pnpm portable:dist 通过。目录版与客户 ZIP 的后台 JAR 一致，前端脚本、主进程和配置模块均匹配构建输出。v1.04 发布 ID 为 c472ff3e-b049-4d76-b66f-ada06b04346d。
+- Windows pnpm portable:dist 通过。目录版与客户 ZIP 的后台 JAR 一致，前端脚本、主进程和配置模块均匹配构建输出。已包含自动生成的 13 种语言提示并复测。v1.04 最终发布 ID 为 5b92db8d-c4ca-42f4-80ae-ab9df4d9e4a7。
 - 隔离配置启动目录版，旧值 192.168.1. 10 不阻止启动。验证错误 IP 在页面及 IPC 均被拒绝，修正为原地址可保存，两次启动的连接和文件均保留自定义端口 18090。未连接客户会员服务器。
 - 额外的跨页面脚本 test-settings-touch-ui 和 test-game-catalog-ui 分别在旧游戏卡片编辑按钮、旧人数数字输入框处超时，当前界面已移除前者并将后者改为下拉框。配置专用测试全部通过。

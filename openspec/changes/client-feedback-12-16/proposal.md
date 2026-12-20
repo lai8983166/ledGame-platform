@@ -32,4 +32,4 @@
 
 ## Impact
 
-涉及 ledGame-backend 会员连接、关卡处理和 Rank 配色、ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口，更新中英文 IP 提示。
+涉及 ledGame-backend 会员连接、关卡处理和 Rank 配色、ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口，更新多语言 IP 提示。
