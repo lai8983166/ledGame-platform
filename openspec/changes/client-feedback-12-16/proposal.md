@@ -26,7 +26,7 @@
 - `rank-session-player-colors` 更新前四位玩家默认颜色。
 - `game-pixel-light-layout-editor` 符号灯清空及保存反馈。
 - `per-game-floor-wiring` 面板编号及配置字号。
-- `game-client-settings-layout` 配置资源保留原名。
+- `game-client-settings-layout` 配置资源保留原名，符号灯布局、特效和关卡配置字号与全局配置一致。
 
 ## Impact
 

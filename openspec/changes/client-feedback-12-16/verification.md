@@ -53,3 +53,9 @@
 ledGame 6211a5d 通过 13 项单元测试、20 项调试界面测试和 36 组像素对齐测试。运行后测量四面圆灯和方灯，覆盖 16×36 常规布局、8×8 单面 64 灯密集布局、窗口缩放与独立点击。
 
 Windows pnpm portable:dist 通过。目录版与 ZIP 的 app.asar 均包含与构建输出逐字节相同的 index-zrrUs493.js。发布 ID 为 6cc613f5-a38c-457c-b304-ee6aeb342fb2，ZIP SHA-256 为 ba94b674e79236d6193999af7adfd1f828e9bd5a798d7b277d84e86942c058c7。
+
+## 配置界面字号验证
+
+ledGame ef48e2f 通过 17 项编辑器界面测试和 4 项符号灯布局测试。浏览器检查了符号灯、特效和两类关卡配置的实际字号，并验证密集帧刻度、保存和预览。
+
+Windows pnpm portable:dist 通过。目录版与客户 ZIP 的 app.asar 均包含与本次构建输出逐字节相同的配置样式。发布 ID 为 601d6408-e579-45c6-99a1-280bd532e744。
