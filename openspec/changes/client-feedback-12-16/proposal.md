@@ -11,6 +11,8 @@
 
 - 调试时全局失败执行选定策略，恢复 Rank 前四位玩家的旧端默认色。
 
+- 修复会员管理端 IP 无效仍写入、改回原值无法保存的问题。
+
 ## Capabilities
 
 ### New Capabilities
@@ -26,8 +28,8 @@
 - `rank-session-player-colors` 更新前四位玩家默认颜色。
 - `game-pixel-light-layout-editor` 符号灯清空及保存反馈。
 - `per-game-floor-wiring` 面板编号及配置字号。
-- `game-client-settings-layout` 配置资源保留原名，符号灯布局、特效和关卡配置字号与全局配置一致。
+- `game-client-settings-layout` 会员管理端 IP 校验及失败恢复，配置资源保留原名，符号灯布局、特效和关卡配置字号与全局配置一致。
 
 ## Impact
 
-涉及 ledGame-backend 关卡处理和 Rank 配色、ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口和现有翻译。
+涉及 ledGame-backend 会员连接、关卡处理和 Rank 配色、ledGame 触屏界面、测试和 Windows 目录版及 ZIP。沿用后台接口，更新中英文 IP 提示。
